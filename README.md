@@ -22,13 +22,15 @@ Redakcja naukowa: ks. Paweł Nowogórski, Wojciech Polak i Waldemar Rozynkowski.
 | Tom | Tytuł | Rok według strony tytułowej | ISBN |
 |---|---|---|---|
 | I | [Kościół a młodzież w Polsce po II wojnie światowej – pełny PDF](publikacje/roczniki-ksiedza-jerzego-tom-01.pdf) | 2016 | 978-83-942011-2-8 |
-| II | Wielkie postacie Tysiąclecia Chrztu Polski | 2016 | 978-83-942011-3-5 |
+| II | [Wielkie postacie Tysiąclecia Chrztu Polski – pełny PDF](publikacje/roczniki-ksiedza-jerzego-tom-02.pdf) | 2016 | 978-83-942011-3-5 |
 | III | Pielgrzymki i miejsca pielgrzymowania w Polsce w XX i XXI wieku | 2017 | 978-83-942011-5-9 |
 | IV | Postacie Polski Niepodległej | 2019 | 978-83-8180-012-9 |
 | V | Męczennicy za wiarę i Ojczyznę | 2020 | 978-83-8180-187-4 |
 | VI | Drogi do świętości | 2021 | Do ustalenia |
 
 *Tom I: Fundacja Centrum Edukacji Młodzieży w Górsku; 166 stron PDF z okładkami. ISBN potwierdzony na tylnej okładce.*
+
+*Tom II: Fundacja Centrum Edukacji Młodzieży w Górsku; 168 stron PDF. ISBN zgodnie ze stroną redakcyjną i rejestrem: 978-83-942011-3-5. Tylna okładka dostępnego egzemplarza cyfrowego omyłkowo podaje ISBN tomu I. Zachowano okładkę bez zmian.*
 
 *Tom III: rok 2017 na stronie tytułowej, wpis w rejestrze ISBN w 2018 r.*
 
