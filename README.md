@@ -12,7 +12,7 @@ Niezależny badacz – doktor teologii / Independent researcher – PhD in Theol
 - [Rekord w Internet Archive](https://archive.org/details/Pawel-Nowogorski-Markiewicz-2010)
 
 ### 2. Przewodnik dla wychowawców (2012)
-**Współczesne społeczne wychowanie dzieci i młodzieży w duchu księdza Markiewicza. Markiewiczowski przewodnik dla wychowawców**. Paweł Nowogórski, Centrum Myśli Michalickiej i Wydawnictwo Michalineum, 2012. ISBN 978-83-930311-4-6 i 978-83-7019-531-1. Pełny PDF, z oryginalną przednią i tylną okładką. 74 strony PDF (część zawiera rozkładówki).
+**Współczesne społeczne wychowanie dzieci i młodzieży w duchu księdza Markiewicza. Markiewiczowski przewodnik dla wychowawców**. Paweł Nowogórski, Centrum Myśli Michalickiej i Wydawnictwo Michalineum, 2012. ISBN 978-83-930311-4-6 i 978-83-7019-531-1. Pełny PDF, z technicznie oczyszczonym skanem oryginalnej przedniej okładki i niezmienioną tylną okładką. 74 strony PDF (część zawiera rozkładówki).
 
 - [Pobierz pełny PDF bezpłatnie](publikacje/nowogorski-wychowanie-2012.pdf)
 
