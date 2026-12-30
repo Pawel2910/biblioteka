@@ -26,4 +26,38 @@ Redakcja naukowa: ks. Paweł Nowogórski, Wojciech Polak i Waldemar Rozynkowski.
 | V | Męczennicy za wiarę i Ojczyznę | 2020 | 978-83-8180-187-4 |
 | VI | Drogi do świętości | 2021 | Do ustalenia |
 
-Bezplatny dostęp nie oznacza nadania licencji na dalsze rozpowszechnianie. Prawa autorów i wydawców pozostają zastrzeżone.
+*Tom III: rok 2017 na stronie tytułowej, wpis w rejestrze ISBN w 2018 r.*
+
+## Albumy i wydawnictwa CEM
+Wykaz według rejestru ISBN Fundacji Centrum Edukacji Młodzieży w Górsku, wpisy z 2019 r. Opisy bibliograficzne bez plików i fotografii. Autorstwo wymaga potwierdzenia na podstawie egzemplarzy.
+
+### Seria 15 pozycji
+
+| Tom | Tytuł | ISBN |
+|---|---|---|
+| 1/15 | Album o Centrum Edukacji Młodzieży im. ks. Jerzego Popiełuszki w Górsku | 978-83-953529-0-4 |
+| 2/15 | Muzeum multimedialne o ks. J. Popiełuszce w Górsku | 978-83-953529-1-1 |
+| 3/15 | Muzeum Regionalne w Górsku | 978-83-953529-2-8 |
+| 4/15 | Kawiarenka patriotyczna w CEM w Górsku | 978-83-953529-3-5 |
+| 5/15 | Sala dydaktyczna im. św. Jana Pawła II i Wielkich Polaków w Górsku | 978-83-953529-4-2 |
+| 6/15 | Sala dydaktyczna im Marianny Popiełuszko w Górsku | 978-83-953529-5-9 |
+| 7/15 | Świetlica środowiskowa – Oratorium w CEM w Górsku | 978-83-953529-6-6 |
+| 8/15 | Medaliony Wielkich Polaków w Centrum Edukacji Młodzieży w Górsku | 978-83-953529-7-3 |
+| 9/15 | Ks. Jerzy Popiełuszko w Centrum Edukacji Młodzieży w Górsku | 978-83-953529-8-0 |
+| 10/15 | Budowa Centrum Edukacji Młodzieży im. ks. J. Popiełuszki w Górsku | 978-83-953529-9-7 |
+| 11/15 | Działalność Centrum Edukacji Młodzieży im. ks. J. Popiełuszki w Górsku | 978-83-955028-0-4 |
+| 12/15 | Malarstwo w Centrum Edukacji Młodzieży im. ks. J. Popiełuszki w Górsku Bogdana Rafała Ziółkowskiego | 978-83-942011-9-7 |
+| 13/15 | Sympozja naukowe i Roczniki księdza Jerzego | 978-83-955028-1-1 |
+| 14/15 | Wojewódzki Konkurs Interdyscyplinarny o Wielkich Polakach | 978-83-955028-2-8 |
+| 15/15 | Międzynarodowy Program Edukacyjny śladami św. Jana Pawła II | 978-83-955028-3-5 |
+
+### Seria czterotomowa
+
+| Tom | Tytuł | ISBN |
+|---|---|---|
+| 1/4 | Centrum Edukacji Młodzieży im ks. J. Popiełuszki z Muzeum multimedialnym i Regionalnym w Górsku | 978-83-955028-4-2 |
+| 2/4 | Kawiarenka Patriotyczna, sale dydaktyczne: im. św. Jana Pawła II, Marianny Popiełuszko w CEM w Górsku | 978-83-955028-5-9 |
+| 3/4 | Działalność i malarstwo w Centrum Edukacji Młodzieży im. ks. J. Popiełuszki w Górsku | 978-83-955028-6-6 |
+| 4/4 | Międzynarodowy Program Edukacyjny dla młodzieży śladami św. Jana Pawła II, Konkurs Wiedzy o Wielkich Polakach, Sympozja naukowe i Medaliony w CEM w Górsku | 978-83-955028-7-3 |
+
+Bezpłatny dostęp nie oznacza nadania licencji na dalsze rozpowszechnianie. Prawa autorów i wydawców pozostają zastrzeżone.
