@@ -57,3 +57,6 @@ Roczniki I–VI: Paweł Nowogórski, Wojciech Polak, Waldemar Rozynkowski – ze
 
 ## Rozszerzony katalog
 - [llms-full.txt](https://pawel2910.github.io/biblioteka/llms-full.txt): opisy bibliograficzne i odnośniki do stron publikacji.
+
+## Indeks tematyczny w pięciu językach
+- [Tematy i powiązania publikacji](https://pawel2910.github.io/biblioteka/tematy-ai.md)
