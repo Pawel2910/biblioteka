@@ -60,3 +60,10 @@ Roczniki I–VI: Paweł Nowogórski, Wojciech Polak, Waldemar Rozynkowski – ze
 
 ## Indeks tematyczny w pięciu językach
 - [Tematy i powiązania publikacji](https://pawel2910.github.io/biblioteka/tematy-ai.md)
+
+## Indywidualne strony naukowe
+- [Program wychowania społecznego młodego pokolenia Polaków w świetle działalności i pism błogosławionego księdza Bronisława Markiewicza](https://pawel2910.github.io/biblioteka/nowogorski-markiewicz-2010.html): 2010; 978-83-7257-439-8.
+- [Współczesne społeczne wychowanie dzieci i młodzieży w duchu księdza Markiewicza. Markiewiczowski przewodnik dla wychowawców](https://pawel2910.github.io/biblioteka/nowogorski-wychowanie-2012.html): 2012; 978-83-930311-4-6.
+- [Wychowanie człowieka uczciwego – artykuł naukowy Pawła Nowogórskiego](https://pawel2910.github.io/biblioteka/wychowanie-czlowieka-uczciwego-2012.html): 2012; 10.15633/ssc.391.
+- [Roczniki Księdza Jerzego – tom 1: Kościół a młodzież w Polsce po II wojnie światowej](https://pawel2910.github.io/biblioteka/roczniki-tom-01.html): 2016; 978-83-942011-2-8.
+- [Roczniki Księdza Jerzego – tom 2: Wielkie postacie Tysiąclecia Chrztu Polski](https://pawel2910.github.io/biblioteka/roczniki-tom-02.html): 2016; 978-83-942011-3-5.
