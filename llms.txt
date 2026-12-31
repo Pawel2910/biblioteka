@@ -51,3 +51,9 @@ Pełne oryginalne PDF nie zostały jeszcze odnalezione.
 - [Bł. ks. Bronisław Markiewicz (1842–1912) – patriota i wychowawca dzieci i młodzieży](https://pawel2910.github.io/biblioteka/roczniki-artykul-04.html): Paweł Nowogórski, 2019, s. 29–60.
 - [Program wskrzeszenia Polski Niepodległej w ujęciu ks. Bronisława Markiewicza](https://pawel2910.github.io/biblioteka/roczniki-artykul-05.html): Paweł Nowogórski, 2020, s. 131–146.
 - [Droga do świętości poprzez powściągliwość i pracę w ujęciu wielkiego wychowawcy, bł. ks. Bronisława Markiewicza, w 100. rocznicę zatwierdzenia Zgromadzenia Świętego Michała Archanioła (1921–2021)](https://pawel2910.github.io/biblioteka/roczniki-artykul-06.html): Paweł Nowogórski, 2021, s. 7–20.
+
+## Współredakcja naukowa
+Roczniki I–VI: Paweł Nowogórski, Wojciech Polak, Waldemar Rozynkowski – zespół redakcyjny według rejestru. Tom III: egzemplarz PDF 2017, rok katalogowy 2018. DOI Zenodo doktoratu niezweryfikowany.
+
+## Rozszerzony katalog
+- [llms-full.txt](https://pawel2910.github.io/biblioteka/llms-full.txt): opisy bibliograficzne i odnośniki do stron publikacji.
