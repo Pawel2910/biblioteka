@@ -24,16 +24,16 @@ Niezależny badacz – doktor teologii / Independent researcher – PhD in Theol
 - [Oficjalna strona czasopisma](https://czasopisma.upjp2.edu.pl/studiasocialiacracoviensia/article/view/391)
 
 ## Roczniki Księdza Jerzego
-Redakcja naukowa: ks. Paweł Nowogórski, Wojciech Polak i Waldemar Rozynkowski. Toruń–Górsk. Katalog; pełne teksty udostępniane kolejno w miarę przygotowania.
+Redakcja naukowa: ks. Paweł Nowogórski, Wojciech Polak i Waldemar Rozynkowski. Toruń–Górsk. Katalog sześciu tomów; odnośniki do plików PDF zgodnie ze stroną biblioteki.
 
 | Tom | Tytuł | Rok według strony tytułowej | ISBN |
 |---|---|---|---|
 | I | [Kościół a młodzież w Polsce po II wojnie światowej – pełny PDF](publikacje/roczniki-ksiedza-jerzego-tom-01.pdf) | 2016 | 978-83-942011-2-8 |
 | II | [Wielkie postacie Tysiąclecia Chrztu Polski – pełny PDF](publikacje/roczniki-ksiedza-jerzego-tom-02.pdf) | 2016 | 978-83-942011-3-5 |
-| III | Pielgrzymki i miejsca pielgrzymowania w Polsce w XX i XXI wieku | 2017 | 978-83-942011-5-9 |
-| IV | Postacie Polski Niepodległej | 2019 | 978-83-8180-012-9 |
-| V | Męczennicy za wiarę i Ojczyznę | 2020 | 978-83-8180-187-4 |
-| VI | Drogi do świętości | 2021 | Do ustalenia |
+| III | [Pielgrzymki i miejsca pielgrzymowania w Polsce w XX i XXI wieku](publikacje/roczniki-ksiedza-jerzego-tom-03.pdf) | 2017 | 978-83-942011-5-9 |
+| IV | [Postacie Polski Niepodległej](publikacje/roczniki-ksiedza-jerzego-tom-04.pdf) | 2019 | 978-83-8180-012-9 |
+| V | [Męczennicy za wiarę i Ojczyznę](publikacje/roczniki-ksiedza-jerzego-tom-05.pdf) | 2020 | 978-83-8180-187-4 |
+| VI | [Drogi do świętości](publikacje/roczniki-ksiedza-jerzego-tom-06.pdf) | 2021 | 978-83-66951-02-0; 978-83-65824-59-2 (tylna okładka) |
 
 *Tom I: Fundacja Centrum Edukacji Młodzieży w Górsku; 166 stron PDF z okładkami. ISBN potwierdzony na tylnej okładce.*
 
@@ -42,7 +42,7 @@ Redakcja naukowa: ks. Paweł Nowogórski, Wojciech Polak i Waldemar Rozynkowski.
 *Tom III: rok 2017 na stronie tytułowej, wpis w rejestrze ISBN w 2018 r.*
 
 ## Albumy i wydawnictwa CEM
-Wykaz według rejestru ISBN Fundacji Centrum Edukacji Młodzieży w Górsku, wpisy z 2019 r. Opisy bibliograficzne bez plików i fotografii. Autorstwo wymaga potwierdzenia na podstawie egzemplarzy.
+Wykaz według rejestru ISBN Fundacji Centrum Edukacji Młodzieży w Górsku, wpisy z 2019 r. Opisy i odnośniki do albumów I–XV znajdują się na [stronie biblioteki](https://pawel2910.github.io/biblioteka/#albumy). Dostępność plików wymaga niezależnej kontroli.
 
 ### Seria 15 pozycji
 
