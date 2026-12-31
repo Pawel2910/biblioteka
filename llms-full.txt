@@ -170,3 +170,13 @@ https://pawel2910.github.io/biblioteka/roczniki-artykul-06.html
 Powściągliwość i praca jako droga do świętości w ujęciu Markiewicza, w kontekście stulecia zatwierdzenia zgromadzenia michalitów.
 Tom źródłowy: https://pawel2910.github.io/biblioteka/publikacje/roczniki-ksiedza-jerzego-tom-06.pdf
 WordPress: https://pawelnowogorski.wordpress.com/2026/12/31/roczniki-tom-06/
+
+## Indywidualne hasła artykułów PL / EN / IT / ES / FR
+- [roczniki-artykul-01](https://pawel2910.github.io/biblioteka/roczniki-artykul-01.html): Otwarcie CEM, Opening of CEM, Inaugurazione del CEM, Inauguración del CEM, Inauguration du CEM
+- [roczniki-artykul-02](https://pawel2910.github.io/biblioteka/roczniki-artykul-02.html): Markiewicz, wychowanie patriotyczne, Markiewicz, patriotic education, Markiewicz, educazione patriottica, Markiewicz, educación patriótica, Markiewicz, éducation patriotique
+- [roczniki-artykul-03](https://pawel2910.github.io/biblioteka/roczniki-artykul-03.html): Kościół domowy, pielgrzymowanie, Domestic church, pilgrimage, Chiesa domestica, pellegrinaggio, Iglesia doméstica, peregrinación, Église domestique, pèlerinage
+- [roczniki-artykul-04](https://pawel2910.github.io/biblioteka/roczniki-artykul-04.html): Markiewicz, patriotyzm, młodzież, Markiewicz, patriotism, youth, Markiewicz, patriottismo, giovani, Markiewicz, patriotismo, juventud, Markiewicz, patriotisme, jeunesse
+- [roczniki-artykul-05](https://pawel2910.github.io/biblioteka/roczniki-artykul-05.html): Niepodległość Polski, Markiewicz, Polish independence, Markiewicz, Indipendenza polacca, Markiewicz, Independencia polaca, Markiewicz, Indépendance polonaise, Markiewicz
+- [roczniki-artykul-06](https://pawel2910.github.io/biblioteka/roczniki-artykul-06.html): Świętość, powściągliwość i praca, Holiness, temperance and work, Santità, temperanza e lavoro, Santidad, templanza y trabajo, Sainteté, tempérance et travail
+
+Hasła albumów i tomów znajdują się na ich indywidualnych stronach HTML.
