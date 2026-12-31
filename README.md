@@ -15,6 +15,13 @@ Niezależny badacz – doktor teologii / Independent researcher – PhD in Theol
 **Współczesne społeczne wychowanie dzieci i młodzieży w duchu księdza Markiewicza. Markiewiczowski przewodnik dla wychowawców**. Paweł Nowogórski, Centrum Myśli Michalickiej i Wydawnictwo Michalineum, 2012. ISBN 978-83-930311-4-6 i 978-83-7019-531-1. Pełny PDF, z technicznie oczyszczonym skanem oryginalnej przedniej okładki i niezmienioną tylną okładką. 74 strony PDF (część zawiera rozkładówki).
 
 - [Pobierz pełny PDF bezpłatnie](publikacje/nowogorski-wychowanie-2012.pdf)
+- [Rekord bibliograficzny Google Books](https://books.google.com/books/about?id=g7hezwEACAAJ)
+
+### 3. Artykuł naukowy (2012)
+**Wychowanie człowieka uczciwego jako społeczna misja Kościoła w myśli błogosławionego ks. Bronisława Markiewicza (1842–1912)**. Paweł Nowogórski, *Studia Socialia Cracoviensia*, 2012.
+
+- [DOI: 10.15633/ssc.391](https://doi.org/10.15633/ssc.391)
+- [Oficjalna strona czasopisma](https://czasopisma.upjp2.edu.pl/studiasocialiacracoviensia/article/view/391)
 
 ## Roczniki Księdza Jerzego
 Redakcja naukowa: ks. Paweł Nowogórski, Wojciech Polak i Waldemar Rozynkowski. Toruń–Górsk. Katalog; pełne teksty udostępniane kolejno w miarę przygotowania.
