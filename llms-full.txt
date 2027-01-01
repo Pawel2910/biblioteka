@@ -249,3 +249,13 @@ Hasła albumów i tomów znajdują się na ich indywidualnych stronach HTML.
 - [Prasa i dokumentacja działalności edukacyjnej](https://pawel2910.github.io/biblioteka/prasa-dorobek-edukacyjny.html) – dokumentacja edukacyjna i źródła zewnętrzne.
 
 - [Międzynarodowe Programy Edukacyjne 2017–2019](https://pawel2910.github.io/biblioteka/programy-edukacyjne-jana-pawla-ii.html)
+
+- [Kalendarz CEM 2016](https://pawel2910.github.io/biblioteka/cem-kalendarz-2016.html) – pełny PDF.
+
+- [Kalendarz CEM 2017](https://pawel2910.github.io/biblioteka/cem-kalendarz-2017.html) – pełny PDF.
+
+- [Kalendarz CEM 2018](https://pawel2910.github.io/biblioteka/cem-kalendarz-2018.html) – pełny PDF.
+
+- [Kalendarz CEM 2019](https://pawel2910.github.io/biblioteka/cem-kalendarz-2019.html) – pełny PDF.
+
+- [Kalendarz CEM 2020](https://pawel2910.github.io/biblioteka/cem-kalendarz-2020.html) – pełny PDF.
