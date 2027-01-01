@@ -46,10 +46,10 @@ Pełne oryginalne PDF nie zostały jeszcze odnalezione.
 
 ## Indywidualne artykuły w Rocznikach
 - [Poświęcenie i otwarcie Centrum Edukacji Młodzieży im. ks. Jerzego Popiełuszki w Górsku (17 października 2014 r.)](https://pawel2910.github.io/biblioteka/roczniki-artykul-01.html): Paweł Nowogórski, 2016, s. 109–117.
-- [Ksiądz Bronisław Markiewicz wielki wychowawca i patriota](https://pawel2910.github.io/biblioteka/roczniki-artykul-02.html): Paweł Nowogórski, 2016, s. 7–38.
-- [Wychowanie, idea i pielgrzymowanie kościoła domowego w ujęciu bł. ks. Bronisława Markiewicza oraz pielgrzymowanie do Górska – miejsca związanego z bł. ks. Jerzym Popiełuszką](https://pawel2910.github.io/biblioteka/roczniki-artykul-03.html): Paweł Nowogórski, 2018, s. 79–90.
+- [Ksiądz Bronisław Markiewicz wielki wychowawca i patriota](https://pawel2910.github.io/biblioteka/roczniki-artykul-02.html): Paweł Nowogórski, 2016, s. 7–38. Podtytuł: Współczesne wychowanie dzieci i młodzieży w duchu bł. ks. Bronisława Markiewicza.
+- [Wychowanie, idea i pielgrzymowanie kościoła domowego w ujęciu bł. ks. Bronisława Markiewicza oraz pielgrzymowanie do Górska – miejsca związanego z bł. ks. Jerzym Popiełuszką](https://pawel2910.github.io/biblioteka/roczniki-artykul-03.html): Paweł Nowogórski, 2018, s. 79–90. [Wydanie 2018 – UMK](https://repozytorium.umk.pl/server/api/core/bitstreams/0e980096-a7e3-4908-831b-b7ffa7665627/content#page=4); plik archiwalny 2017, s. 71–82.
 - [Bł. ks. Bronisław Markiewicz (1842–1912) – patriota i wychowawca dzieci i młodzieży](https://pawel2910.github.io/biblioteka/roczniki-artykul-04.html): Paweł Nowogórski, 2019, s. 29–60.
-- [Program wskrzeszenia Polski Niepodległej w ujęciu ks. Bronisława Markiewicza](https://pawel2910.github.io/biblioteka/roczniki-artykul-05.html): Paweł Nowogórski, 2020, s. 131–146.
+- [Program wskrzeszenia Polski Niepodległej w ujęciu ks. Bronisława Markiewicza](https://pawel2910.github.io/biblioteka/roczniki-artykul-05.html): Paweł Nowogórski, 2020, s. 131–145 (s. 146 pusta).
 - [Droga do świętości poprzez powściągliwość i pracę w ujęciu wielkiego wychowawcy, bł. ks. Bronisława Markiewicza, w 100. rocznicę zatwierdzenia Zgromadzenia Świętego Michała Archanioła (1921–2021)](https://pawel2910.github.io/biblioteka/roczniki-artykul-06.html): Paweł Nowogórski, 2021, s. 7–20.
 
 ## Współredakcja naukowa
@@ -226,15 +226,15 @@ Hasła albumów i tomów znajdują się na ich indywidualnych stronach HTML.
 
 ## Indywidualne rekordy KJB
 - [Artykuł KJB 01](https://pawel2910.github.io/biblioteka/kjb-artykul-01.html)
-- [Artykuł KJB 02](https://pawel2910.github.io/biblioteka/kjb-artykul-02.html)
-- [Artykuł KJB 03](https://pawel2910.github.io/biblioteka/kjb-artykul-03.html)
+- [Artykuł KJB 02](https://pawel2910.github.io/biblioteka/kjb-artykul-02.html) — [Pełny tekst u wydawcy](https://kjb24.pl/wychowanie-patriotyczne-u-ks-bronislawa-markiewicza)
+- [Artykuł KJB 03](https://pawel2910.github.io/biblioteka/kjb-artykul-03.html) — [Pełny tekst u wydawcy](https://kjb24.pl/rozumienie-patriotyzmu-ojczyzna)
 - [Artykuł KJB 04](https://pawel2910.github.io/biblioteka/kjb-artykul-04.html)
 - [Artykuł KJB 05](https://pawel2910.github.io/biblioteka/kjb-artykul-05.html)
 - [Artykuł KJB 06](https://pawel2910.github.io/biblioteka/kjb-artykul-06.html)
-- [Artykuł KJB 07](https://pawel2910.github.io/biblioteka/kjb-artykul-07.html)
-- [Artykuł KJB 08](https://pawel2910.github.io/biblioteka/kjb-artykul-08.html)
+- [Artykuł KJB 07](https://pawel2910.github.io/biblioteka/kjb-artykul-07.html) — [Pełny tekst u wydawcy](https://kjb24.pl/plan-odrodzenia-polski-1)
+- [Artykuł KJB 08](https://pawel2910.github.io/biblioteka/kjb-artykul-08.html) — [Oficjalny spis treści numeru (nie pełny tekst artykułu)](https://kjb24.pl/ktoz-jak-bog-nowy-numer-4-2018)
 - [Artykuł KJB 09](https://pawel2910.github.io/biblioteka/kjb-artykul-09.html)
-- [Artykuł KJB 10](https://pawel2910.github.io/biblioteka/kjb-artykul-10.html)
+- [Artykuł KJB 10](https://pawel2910.github.io/biblioteka/kjb-artykul-10.html) — [Oficjalny spis treści numeru (nie pełny tekst artykułu)](https://kjb24.pl/ktoz-jak-bog-nowy-numer-5-2019)
 - [Artykuł KJB 11](https://pawel2910.github.io/biblioteka/kjb-artykul-11.html)
 
 - [Wychowawcza troska o młodzież – Pedagogika Katolicka 2007](https://pawel2910.github.io/biblioteka/pedagogika-katolicka-2007.html)
