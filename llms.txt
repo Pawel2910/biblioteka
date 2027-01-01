@@ -93,3 +93,5 @@ Roczniki I–VI: Paweł Nowogórski, Wojciech Polak, Waldemar Rozynkowski – ze
 - [Wojewódzki Konkurs Interdyscyplinarny o Wielkich Polakach](https://pawel2910.github.io/biblioteka/konkurs-wielcy-polacy.html) – dokumentacja edukacyjna i źródła zewnętrzne.
 
 - [Prasa i dokumentacja działalności edukacyjnej](https://pawel2910.github.io/biblioteka/prasa-dorobek-edukacyjny.html) – dokumentacja edukacyjna i źródła zewnętrzne.
+
+- [Międzynarodowe Programy Edukacyjne 2017–2019](https://pawel2910.github.io/biblioteka/programy-edukacyjne-jana-pawla-ii.html)
