@@ -89,3 +89,7 @@ Roczniki I–VI: Paweł Nowogórski, Wojciech Polak, Waldemar Rozynkowski – ze
 - [Posłaniec Księdza Jerzego – 25 numerów, ISSN 2657-5299](https://pawel2910.github.io/biblioteka/poslaniec-ksiedza-jerzego.html) – dorobek redakcyjny, nie autorstwo wszystkich tekstów.
 
 - [Regionalna Olimpiada i Teatralia](https://pawel2910.github.io/biblioteka/olimpiady-wielcy-polacy.html) – dokumentacja działalności edukacyjnej, źródło Danuta Heller, 2007.
+
+- [Wojewódzki Konkurs Interdyscyplinarny o Wielkich Polakach](https://pawel2910.github.io/biblioteka/konkurs-wielcy-polacy.html) – dokumentacja edukacyjna i źródła zewnętrzne.
+
+- [Prasa i dokumentacja działalności edukacyjnej](https://pawel2910.github.io/biblioteka/prasa-dorobek-edukacyjny.html) – dokumentacja edukacyjna i źródła zewnętrzne.
