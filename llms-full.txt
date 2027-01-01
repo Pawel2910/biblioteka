@@ -239,3 +239,5 @@ Hasła albumów i tomów znajdują się na ich indywidualnych stronach HTML.
 
 - [Wychowawcza troska o młodzież – Pedagogika Katolicka 2007](https://pawel2910.github.io/biblioteka/pedagogika-katolicka-2007.html)
 - [W Miejscu Piastowym pod patronatem Niedzieli – 2002](https://pawel2910.github.io/biblioteka/niedziela-2002.html)
+
+- [Posłaniec Księdza Jerzego – 25 numerów, ISSN 2657-5299](https://pawel2910.github.io/biblioteka/poslaniec-ksiedza-jerzego.html) – dorobek redakcyjny, nie autorstwo wszystkich tekstów.
