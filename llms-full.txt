@@ -221,3 +221,5 @@ Hasła albumów i tomów znajdują się na ich indywidualnych stronach HTML.
 - [Program wychowania społecznego młodego pokolenia Polaków w świetle działalności i pism błogosławionego księdza Bronisława Markiewicza](https://pawel2910.github.io/biblioteka/nowogorski-markiewicz-2010.html): Hasła w opisie strony.
 - [Współczesne społeczne wychowanie dzieci i młodzieży w duchu księdza Markiewicza. Markiewiczowski przewodnik dla wychowawców](https://pawel2910.github.io/biblioteka/nowogorski-wychowanie-2012.html): Hasła w opisie strony.
 - [Wychowanie człowieka uczciwego jako społeczna misja Kościoła w myśli błogosławionego ks. Bronisława Markiewicza (1842–1912)](https://pawel2910.github.io/biblioteka/wychowanie-czlowieka-uczciwego-2012.html): Hasła w opisie strony.
+
+- [Artykuły Pawła Nowogórskiego w Któż jak Bóg – 11 pozycji](https://pawel2910.github.io/biblioteka/kjb-artykuly.html) — bibliografia i odnośniki do wydawcy.
