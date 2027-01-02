@@ -106,3 +106,10 @@ Roczniki I–VI: Paweł Nowogórski, Wojciech Polak, Waldemar Rozynkowski – ze
 
 ## Rozszerzony katalog
 - [llms-full.txt](https://pawel2910.github.io/biblioteka/llms-full.txt): opisy bibliograficzne i odnośniki do stron publikacji.
+
+
+## Dorobek CEM i publikacje — aktualizacja 2027-01-02
+- Droga krzyżowa z błogosławionym księdzem Jerzym Popiełuszko (2018), Waldemar Rozynkowski i Paweł Nowogórski, ISBN 978-83-942011-7-3: https://pawel2910.github.io/biblioteka/droga-krzyzowa-2018.html; WordPress: https://pawelnowogorski.wordpress.com/2027/01/02/droga-krzyzowa-2018/; oryginał UMK: https://repozytorium.umk.pl/server/api/core/bitstreams/e0711218-23db-4497-be6e-5919c03e28e0/content.
+- Działalność CEM w Górsku, udokumentowane wydarzenia 2014–2019: https://pawel2910.github.io/biblioteka/cem-album-11.html#cem-wydarzenia-2014-2019. Rozróżniono organizatorów, współorganizatorów i uczestników; źródła Roczniki Księdza Jerzego. Opisy w 12 językach.
+- Monografia 2012: https://doi.org/10.5281/zenodo.25843323
+- Roczniki Księdza Jerzego VI: https://doi.org/10.5281/zenodo.25849817
